@@ -49,7 +49,7 @@ export default function App() {
   return (
     <>
       <nav className="appbar">
-        <strong>PO Intelligence</strong>
+        <strong>Order Checker</strong>
         <a href="#/" className={!route.startsWith("/settings") ? "active" : ""}>Purchase orders</a>
         {role === "admin" && <a href="#/settings" className={route === "/settings" ? "active" : ""}>Settings</a>}
         <span className="spacer" />

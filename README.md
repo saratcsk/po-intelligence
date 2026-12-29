@@ -1,4 +1,4 @@
-# PO Intelligence
+# Order Checker (formerly PO Intelligence)
 
 **AI purchase-order processing on AWS, built end to end as a personal learning project.**
 A PDF or scanned purchase order goes in; a validated sales order comes out, or a clear list of what a person needs to check.

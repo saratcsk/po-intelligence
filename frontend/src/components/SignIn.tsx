@@ -26,7 +26,7 @@ export function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
   return (
     <main className="signin">
       <form onSubmit={(e) => { e.preventDefault(); signIn(value); }} className="card">
-        <h1>PO Intelligence</h1>
+        <h1>Order Checker</h1>
         <p className="muted">Paste your access token to continue. It is kept only in this browser tab.</p>
         <input type="password" value={value} onChange={(e) => setValue(e.target.value)}
                placeholder="Access token" autoFocus required />
