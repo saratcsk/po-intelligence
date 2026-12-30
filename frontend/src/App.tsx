@@ -50,14 +50,14 @@ export default function App() {
     <>
       <nav className="appbar">
         <strong>Order Checker</strong>
-        <a href="#/" className={!route.startsWith("/settings") ? "active" : ""}>Purchase orders</a>
+        <a href="#/" className={!route.startsWith("/settings") ? "active" : ""}>Orders</a>
         {role === "admin" && <a href="#/settings" className={route === "/settings" ? "active" : ""}>Settings</a>}
         <span className="spacer" />
         {role && <span className="role">{role === "admin" ? "Admin" : role === "csr" ? "CSR" : "Demo · read-only"}</span>}
         <button className="link" onClick={signOut}>Sign out</button>
       </nav>
       {role === "viewer" && (
-        <p className="demo-banner">You are viewing a read-only demo with synthetic purchase orders. Uploading,
+        <p className="demo-banner">You are viewing a read-only demo with synthetic orders. Uploading,
           editing and approving are switched off for this account.</p>
       )}
       {screen}

@@ -37,7 +37,7 @@ export function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
           <button type="button" className="secondary" disabled={busy} onClick={() => signIn(DEMO_TOKEN)}>
             Explore the read-only demo
           </button>
-          <p className="muted small">See real AI-processed sample POs. Nothing can be uploaded or changed.</p>
+          <p className="muted small">See real AI-processed sample orders. Nothing can be uploaded or changed.</p>
         </>)}
         <p className="muted small disclaimer">Personal learning project for educational purposes only.
           Not a product, not for sale and not offered as a service. All data is synthetic.</p>

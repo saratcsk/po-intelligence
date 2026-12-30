@@ -265,5 +265,5 @@ export function PoDetail({ poId, onBack, onSignOut, readOnly }:
 }
 
 function BackLink({ onBack }: { onBack: () => void }) {
-  return <button className="link back" onClick={onBack}>← All purchase orders</button>;
+  return <button className="link back" onClick={onBack}>← All orders</button>;
 }

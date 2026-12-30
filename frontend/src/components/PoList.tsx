@@ -61,7 +61,7 @@ export function PoList({ onOpen, onSignOut, canUpload }:
   return (
     <main className="page">
       <header className="topbar">
-        <h1>Purchase orders</h1>
+        <h1>Orders</h1>
         <div className="actions">
           {canUpload && (<>
             <input ref={fileInput} type="file" accept=".pdf,.png,.jpg,.jpeg" hidden onChange={upload} />
@@ -83,7 +83,7 @@ export function PoList({ onOpen, onSignOut, canUpload }:
       </nav>
 
       {loading ? <p className="muted">Loading…</p> : shown.length === 0 ? (
-        <p className="muted">No purchase orders here yet. Upload one to get started.</p>
+        <p className="muted">No orders here yet. Upload one to get started.</p>
       ) : (
         <div className="table-wrap">
           <table>
